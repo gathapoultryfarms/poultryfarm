@@ -1,0 +1,620 @@
+
+/* GATHA POULTRY FARM WEBSITE */
+
+:root {
+    --green: #347548;
+    --dark-green: #174b2b;
+    --gold: #e6b52d;
+    --light-green: #eff6ed;
+    --cream: #fffdf5;
+    --white: #ffffff;
+    --text: #444444;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--text);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* HEADER */
+
+header {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+.navbar {
+    min-height: 90px;
+    padding: 10px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--green);
+}
+
+.brand img {
+    width: 72px;
+    height: 72px;
+    object-fit: contain;
+}
+
+.brand h2 {
+    font-size: 25px;
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+.brand span {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: var(--dark-green);
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    font-size: 28px;
+    cursor: pointer;
+    color: var(--green);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 80px 8%;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(15, 55, 29, 0.90),
+            rgba(15, 55, 29, 0.25)
+        ),
+        url("../images/hero-farm.jpg")
+        center/cover no-repeat;
+
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tagline {
+    color: var(--gold);
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    background: var(--green);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--dark-green);
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid white;
+    margin-left: 10px;
+}
+
+.btn-outline:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+}
+
+/* FEATURES */
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 40px 7%;
+    background: var(--light-green);
+    text-align: center;
+}
+
+.feature-icon {
+    font-size: 38px;
+}
+
+.feature h3 {
+    color: var(--green);
+    margin: 8px 0;
+}
+
+/* COMMON SECTIONS */
+
+.section {
+    padding: 85px 8%;
+}
+
+.subtitle {
+    color: var(--green);
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2,
+.about-content h2 {
+    color: var(--dark-green);
+    font-size: 36px;
+    line-height: 1.3;
+    margin: 12px 0 18px;
+}
+
+/* ABOUT */
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.about-image img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.about-content p {
+    margin-bottom: 15px;
+}
+
+/* PRODUCTS */
+
+.products {
+    background: var(--cream);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 25px;
+}
+
+.product-info h3 {
+    color: var(--green);
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.product-link {
+    display: inline-block;
+    color: var(--green);
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* SERVICES */
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: var(--light-green);
+    text-align: center;
+    padding: 35px 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    background: #e0eddb;
+    transform: translateY(-5px);
+}
+
+.service-icon {
+    font-size: 45px;
+}
+
+.service-card h3 {
+    color: var(--green);
+    margin: 15px 0;
+}
+
+/* GALLERY */
+
+.gallery {
+    background: var(--cream);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.03);
+}
+
+/* WHY CHOOSE US */
+
+.why-us {
+    background:
+        linear-gradient(
+            rgba(23,75,43,0.93),
+            rgba(23,75,43,0.93)
+        ),
+        url("../images/hero-farm.jpg")
+        center/cover;
+
+    padding: 75px 8%;
+    color: white;
+}
+
+.why-content {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+}
+
+.why-content h2 {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.why-content ul {
+    list-style: none;
+    margin-top: 25px;
+}
+
+.why-content li {
+    margin: 10px;
+    font-size: 17px;
+}
+
+.why-content .subtitle {
+    color: var(--gold);
+}
+
+/* CONTACT */
+
+.contact {
+    background: white;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 45px;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.contact-details {
+    background: var(--light-green);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.contact-logo {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.contact-details h3 {
+    color: var(--green);
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.contact-details p {
+    margin: 15px 0;
+    overflow-wrap: anywhere;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: 2px solid var(--green);
+}
+
+form button {
+    align-self: flex-start;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--dark-green);
+    color: white;
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.footer-logo {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    background: white;
+    border-radius: 8px;
+    padding: 5px;
+    margin: 0 auto 15px;
+}
+
+footer h2 {
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.footer-links {
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: white;
+    margin: 0 12px;
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+}
+
+.copyright {
+    font-size: 13px;
+    color: #ddd;
+    margin-top: 20px;
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp-button {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #25d366;
+    color: white;
+    padding: 13px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    z-index: 999;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 950px) {
+
+    .nav-links {
+        gap: 14px;
+    }
+
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .navbar {
+        padding: 10px 5%;
+    }
+
+    .brand img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .brand h2 {
+        font-size: 20px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 78px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        padding: 15px 5%;
+        align-items: flex-start;
+        gap: 0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        padding: 10px 0;
+        width: 100%;
+    }
+
+    .hero {
+        min-height: 520px;
+        padding: 60px 6%;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .section {
+        padding: 55px 6%;
+    }
+
+    .features,
+    .product-grid,
+    .service-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+
+    .section-heading h2,
+    .about-content h2,
+    .why-content h2 {
+        font-size: 29px;
+    }
+
+    .gallery-grid img {
+        height: 250px;
+    }
+
+    .footer-links a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    .whatsapp-button {
+        right: 15px;
+        bottom: 15px;
+    }
+}
